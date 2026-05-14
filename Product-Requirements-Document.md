@@ -1,4 +1,3 @@
-# Table of Contents
 # 1. Project Overview INC
 # 2. Requirements INC
 # 3. System Architecture INC
