@@ -29,7 +29,12 @@ Flocker (working name) is a social app built for the purpose of helping universi
 
 ## 1.3 Assumptions
 | ID | Assumption | Risk If Wrong |
-|----|------------|---------------|
+|:---:|:---|:---|
+| A1 | App will launch at one campus before expansion. | MVP not built for multi-campuses (Scope Creep). |
+| A2 | Users will use university emails. | Safety concerns from fake accounts. |
+| A3 | A minimum of 100 users is enough for the matching algorithm to work effectively. | Below 100 users, users will see the same profiles and churn. |
+| A4 | MVP will be ready within 3 months of development start. | App not ready for Fall 2026 release. |
+| A5 | Users are willing to share the minimum info without feeling surveilled. | Privacy concerns from desired info. |
 
 ## 1.4 Use Cases (MoSCoW)
 | ID | Case | Description | Priority |
