@@ -19,16 +19,16 @@ Flocker (working name) is a social app built for the purpose of helping universi
 ## 1.2 Stakeholders
 | Stakeholder | Role | Interest |
 |:---|:---|:---|
-| Owner | Franco Bonilla, Tasmiah Jasmine Hasan | Defines vision, prioritizes features, owns roadmap. |
+| Owner/Admin | Franco Bonilla, Tasmiah Jasmine Hasan | Defines vision, prioritizes features, owns roadmap. |
 | Developer | Franco Bonilla, Tasmiah Jasmine Hasan | Builds and maintains the app. |
-| University Student | Primary end user | Finds friends and uses platform. |
+| University Student/User | Primary end user | Finds friends and uses platform. |
 | Friends Across Campus/Campus Organization | Distribution partners | Shares app with networks. |
 | University Admin | Institutional partner/gatekeeper | Allows access, provides policies, endorses app. |
 | Investors | Future stakeholders | ROI, scalability to other campuses, monetization. |
 | Data Privacy Regulator | Compliance stakeholder | PIPEDA compliance (Canada). |
 
 ## 1.3 Assumptions
-| ID | Assumption | Risk If Wrong |
+| ID | Assumption | Risk |
 |:---:|:---|:---|
 | A1 | App will launch at one campus before expansion. | MVP not built for multi-campuses (Scope Creep). |
 | A2 | Users will use university emails. | Safety concerns from fake accounts. |
@@ -36,9 +36,26 @@ Flocker (working name) is a social app built for the purpose of helping universi
 | A4 | MVP will be ready within 3 months of development start. | App not ready for Fall 2026 release. |
 | A5 | Users are willing to share the minimum info without feeling surveilled. | Privacy concerns from desired info. |
 
-## 1.4 Use Cases (MoSCoW)
-| ID | Case | Description | Priority |
-|----|------|-------------|----------|
+## 1.4 User Stories (MoSCoW)
+| ID | Story | Summary | Priority |
+|:---:|:---|:---:|:---:|
+| US-1.01 | As a **new user**, I want to **give info about myself**, so that I can **match with compatible people**. | Questionnaire | Must Have |
+| US-1.02 | As a **new user**, I want to **create a verified account**, so that I can **save my info and matches within my university**. | Account Creation | Should Have |
+| US-1.02 | As a **new user**, I want to **delete my account**, so that I can **remove myself and my info from the app**. | Account Deletion | Should Have |
+| US-1.04 | As a **user**, I want to **update my profile**, so that I can **give my matches context on me**. | Profile Details | Could Have |
+| US-2.01 | As a **user**, I want to **know when the next match is happening**, so that I can **anticipate it and participate in it**. | Event Anticipation | Would Like But Won't Get |
+| US-2.02 | As a **user**, I want to **get matches during an event**, so that I can **see who I am compatible with**. | Receiving Matches | Must Have |
+| US-2.03 | As a **user**, I want to **see explicitly what we are compatible in**, so that I can **start a conversation and have trust in the algorithm**. | Compatibility Summary | Could Have |
+| US-2.04 | As a **user**, I want to **unmatch with certain people**, so that I can **keep my matches to people that I like**. | Unmatching | Should Have |
+| US-2.05 | As an **admin**, I want to **create match events**, so that I can **matching by event**. | Create Match Events | Must Have |
+| US-2.06 | As an **admin**, I want to **edit/delete match events**, so that I can **be adaptable to changes**. | Update Match Events | Must Have |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-. | As a ****, I want to ****, so that I can ****. |  |  |
 
 
 # 2. Requirements INC
