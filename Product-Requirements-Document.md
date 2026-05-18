@@ -24,7 +24,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
 | University Student | Primary end user | Finds friends and uses platform. |
 | Friends Across Campus/Campus Organization | Distribution partners | Shares app with networks. |
 | University Admin | Institutional partner/gatekeeper | Allows access, provides policies, endorses app. |
-| Investors? | Future stakeholders | ROI, scalability to other campuses, monetization. |
+| Investors | Future stakeholders | ROI, scalability to other campuses, monetization. |
 | Data Privacy Regulator | Compliance stakeholder | PIPEDA compliance (Canada). |
 
 ## 1.3 Assumptions
