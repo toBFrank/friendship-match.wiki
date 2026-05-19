@@ -49,11 +49,11 @@ Flocker (working name) is a social app built for the purpose of helping universi
 | US-2.04 | As a **user**, I want to **unmatch with certain people**, so that I can **keep my matches to people that I like**. | Unmatching | Should Have |
 | US-3.01 | As an **admin**, I want to **create match events**, so that I can **start matching by event**. | Create Match Events | Must Have |
 | US-3.02 | As an **admin**, I want to **edit/delete match events**, so that I can **be adaptable to changes**. | Update Match Events | Must Have |
-| US-3.03 | As an **admin**, I want to **see a dashboard of engagement metrics**, so that I can ****.  |  |  |
-| US-. | As an **admin**, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-3.03 | As an **admin**, I want to **see a dashboard of engagement metrics**, so that I can **track data and make decisions based off of it**.  | Analytics Dashboard | Could Have |
+| US-3.04 | As an **admin**, I want to **review reported users**, so that I can **choose what happens to them**. | Review Reported Users | Could Have |
+| US-3.05 | As an **admin**, I want to **have different questionnaires with varying specificity**, so that I can **start matching immediately without having to think of my own questions**. | Questionnaire Types | Must Have |
+| US-3.06 | As an **admin**, I want to **edit the questionnaire and add my own questions**, so that I can **tailor it according to my needs**. | Questionnaire Editing | Would Like But Won't Get |
+| US-5.01 | As a **product owner**, I want to **adjust the algorithm**, so that I can **improve match quality without rewriting code**. | Algorithm Tuning | Would Like But Won't Get |
 | US-4.01 | As a **user**, I want to **chat with my matches**, so that I can **we can get to know each other**. | Messaging | Could Have |
 | US-4.02 | As a **user**, I want to **have icebreaker prompts in my chats**, so that I can **start a low-pressure conversation**. | Icebreaker Prompts | Would Like But Won't Get |
 | US-4.03 | As a **user**, I want to **move our chat to another platform**, so that I can **stay in touch once we've connected**. | Share External Contact | Must Have |
