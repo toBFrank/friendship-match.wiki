@@ -47,15 +47,19 @@ Flocker (working name) is a social app built for the purpose of helping universi
 | US-2.02 | As a **user**, I want to **get matches during an event**, so that I can **see who I am compatible with**. | Receiving Matches | Must Have |
 | US-2.03 | As a **user**, I want to **see explicitly what we are compatible in**, so that I can **start a conversation and have trust in the algorithm**. | Compatibility Summary | Could Have |
 | US-2.04 | As a **user**, I want to **unmatch with certain people**, so that I can **keep my matches to people that I like**. | Unmatching | Should Have |
-| US-2.05 | As an **admin**, I want to **create match events**, so that I can **matching by event**. | Create Match Events | Must Have |
-| US-2.06 | As an **admin**, I want to **edit/delete match events**, so that I can **be adaptable to changes**. | Update Match Events | Must Have |
+| US-3.01 | As an **admin**, I want to **create match events**, so that I can **start matching by event**. | Create Match Events | Must Have |
+| US-3.02 | As an **admin**, I want to **edit/delete match events**, so that I can **be adaptable to changes**. | Update Match Events | Must Have |
+| US-3.03 | As an **admin**, I want to **see a dashboard of engagement metrics**, so that I can ****.  |  |  |
+| US-. | As an **admin**, I want to ****, so that I can ****. |  |  |
 | US-. | As a ****, I want to ****, so that I can ****. |  |  |
 | US-. | As a ****, I want to ****, so that I can ****. |  |  |
 | US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
-| US-. | As a ****, I want to ****, so that I can ****. |  |  |
+| US-4.01 | As a **user**, I want to **chat with my matches**, so that I can **we can get to know each other**. | Messaging | Could Have |
+| US-4.02 | As a **user**, I want to **have icebreaker prompts in my chats**, so that I can **start a low-pressure conversation**. | Icebreaker Prompts | Would Like But Won't Get |
+| US-4.03 | As a **user**, I want to **move our chat to another platform**, so that I can **stay in touch once we've connected**. | Share External Contact | Must Have |
+| US-4.04 | As a **user**, I want to **complete tasks with my matches**, so that I can **have specific milestones/ideas to grow our friendship**. | Friendship Tasks | Could Have |
+| US-5.01 | As a **user**, I want to **report users that make me uncomfortable**, so that I can **trust the platform to be a safe space**. | Reporting a User | Should Have |
+| US-5.02 | As a **user**, I want to **block a match**, so that I can **be unreachable and invisible to them**. | Blocking a User | Should Have |
 
 
 # 2. Requirements INC
