@@ -108,7 +108,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
 - US-2.03
   - 2–4 compatibility highlights shown per match (e.g. "Both night owls", "Same faculty", "Both listed hiking")
   - Highlights are generated from all questionnaire dimensions: interests, schedule, personality, values, academic background
-  - Exact numerical compatibility score is hidden from users; a tier label is shown instead (e.g. "Strong Match", "Great Match")
+  - Exact numerical compatibility score is displayed to users ("99.99% Match", etc. )
   - No highlight references a protected characteristic directly — ideology/values shown only as "Similar values outlook", never the specific belief
   - Highlights appear on the match card and persist as a header in the chat thread
 - US-2.04
@@ -175,6 +175,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
   - No contact information is stored by the app's servers after it is delivered to the recipient
 - US-4.04
   - Each chat thread includes an optional "Activities" tab with 3–5 suggested activities generated from shared questionnaire interests (e.g. "Grab coffee at SUB", "Study together at Cameron Library", "Attend a campus event")
+  - Match score increases with activity completion
   - Both users can mark an activity as "Done" — this registers as a shared completion event
   - Completed activities are logged as a meaningful connection signal for Goal 3 analytics
   - Users can suggest a custom activity (free text, 80-char limit)
