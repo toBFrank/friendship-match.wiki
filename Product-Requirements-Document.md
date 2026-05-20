@@ -203,9 +203,47 @@ Flocker (working name) is a social app built for the purpose of helping universi
 
 
 ## 2.2 Non-Functional Requirements
+### Performance: Response times, throughput, transaction rates, etc.
+???
+### Scalability: Horizontal/vertical scaling needs.
+???
+### Security: Authentication, authorization, encryption, etc.
+???
+### Reliability: Expected uptime, disaster recovery, failover systems.
+???
+### Maintainability: Codebase standards, dependency management.
+???
 
 
 # 3. System Architecture INC
+
+## 3.1 Architecture Diagram
+### Presentation Layer
+### Business Layer
+### Persistence Layer
+### Database Layer
+
+## 3.2 Tech Stack
+### Frontend
+- TypeScript
+- React + Next.js 16
+- Tailwind CSS
+- Vercel
+### Backend
+- Ruby on Rails 8 API mode
+  - Sidekiq (Background Jobs)
+  - Action Cable (Websockets)
+  - AWS EC2
+### Database
+- PostgreSQL
+  - AWS RDS
+- Redis (Caching + Websockets)
+  - AWS EC2 (Same instance as backend)
+### Storage
+- Cloudflare R2 (Photos)
+
+*Note: AWS, though a very good skill to learn, might be too expensive, worth considering other platforms for hosting (Render --> Backend, Vercel --> Frontend)*
+
 
 # 4. Module Design INC
 
