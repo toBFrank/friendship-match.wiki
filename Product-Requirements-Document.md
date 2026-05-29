@@ -228,19 +228,16 @@ Flocker (working name) is a social app built for the purpose of helping universi
 - TypeScript
 - React + Next.js 16
 - Tailwind CSS
-- Vercel
+- Vercel (Hosting)
 ### Backend
-- Ruby on Rails 8 API mode
-  - Sidekiq (Background Jobs)
-  - Action Cable (Websockets)
-  - AWS EC2
+- Ruby on Rails 8
+  - API Mode
+  - Devise, devise-jwt (Authentication)
+- Railway (Hosting)
 ### Database
 - PostgreSQL
-  - AWS RDS
-- Redis (Caching + Websockets)
-  - AWS EC2 (Same instance as backend)
-### Storage
-- Cloudflare R2 (Photos)
+  - pg_cron (Scheduling algorithm runs)
+  - Unlogged tables (caching for messaging)
 
 *Note: AWS, though a very good skill to learn, might be too expensive, worth considering other platforms for hosting (Render --> Backend, Vercel --> Frontend)*
 
