@@ -224,7 +224,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
 ### Database Layer
 
 ## 3.2 Tech Stack
-<img width="2800" height="442" alt="my-stack-diagram" src="https://github.com/user-attachments/assets/e002d2eb-bdf8-436e-95dc-7056226994c2" /> \
+<img width="2800" height="4420" alt="my-stack-diagram" src="https://github.com/user-attachments/assets/e002d2eb-bdf8-436e-95dc-7056226994c2" /> \
 <img width="311" height="174" alt="my-stack" src="https://github.com/user-attachments/assets/fcc81c60-df89-42d3-84ac-d7604b6de43b" />
 ### Frontend
 - TypeScript
