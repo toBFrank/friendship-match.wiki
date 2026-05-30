@@ -224,23 +224,32 @@ Flocker (working name) is a social app built for the purpose of helping universi
 ### Database Layer
 
 ## 3.2 Tech Stack
+<img width="2800" height="442" alt="my-stack-diagram" src="https://github.com/user-attachments/assets/e002d2eb-bdf8-436e-95dc-7056226994c2" /> \
+<img width="311" height="174" alt="my-stack" src="https://github.com/user-attachments/assets/fcc81c60-df89-42d3-84ac-d7604b6de43b" />
 ### Frontend
 - TypeScript
-- React + Next.js 16
+- React
 - Tailwind CSS
-- Vercel (Hosting)
 ### Backend
 - Ruby on Rails 8
   - API Mode
+    - Active Record (ORM)
   - Devise, devise-jwt (Authentication)
-- Railway (Hosting)
 ### Database
 - PostgreSQL
   - pg_cron (Scheduling algorithm runs)
   - Unlogged tables (caching for messaging)
-
-*Note: AWS, though a very good skill to learn, might be too expensive, worth considering other platforms for hosting (Render --> Backend, Vercel --> Frontend)*
-
+### Compute/Hosting
+- Railway
+### Storage
+- Cloudflare R2
+### Analytics
+- PostHog (Product)
+- Google Analytics (Web)
+### Transactional Email
+- Resend
+### CI/CD
+- GitHub Actions
 
 # 4. Module Design INC
 
