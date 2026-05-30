@@ -56,7 +56,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
 | US-4.01 | As a **user**, I want to **chat with my matches**, so that I can **we can get to know each other**. | Messaging | Could Have |
 | US-4.02 | As a **user**, I want to **have icebreaker prompts in my chats**, so that I can **start a low-pressure conversation**. | Icebreaker Prompts | Would Like But Won't Get |
 | US-4.03 | As a **user**, I want to **move our chat to another platform**, so that I can **stay in touch once we've connected**. | Share External Contact | Must Have |
-| US-4.04 | As a **user**, I want to **complete tasks with my matches**, so that I can **have specific milestones/ideas to grow our friendship**. | Friendship Tasks | Could Have |
+| US-4.04 | As a **user**, I want to **complete tasks with my matches**, so that I can **have specific milestones/ideas to grow our friendship**. | Friendship Tasks | Should Have |
 | US-5.01 | As a **user**, I want to **report users that make me uncomfortable**, so that I can **trust the platform to be a safe space**. | Reporting a User | Should Have |
 | US-5.02 | As a **user**, I want to **block a match**, so that I can **be unreachable and invisible to them**. | Blocking a User | Should Have |
 | US-6.01 | As a **product owner**, I want the **algorithm to be self-reflective**, so that I can **have match quality improve based on data**. | Algorithm Tuning | Could Have |
@@ -174,12 +174,12 @@ Flocker (working name) is a social app built for the purpose of helping universi
   - Contact sharing event is logged anonymously for analytics (proxy metric for meaningful connection — Goal 3)
   - No contact information is stored by the app's servers after it is delivered to the recipient
 - US-4.04
-  - Each chat thread includes an optional "Activities" tab with 3–5 suggested activities generated from shared questionnaire interests (e.g. "Grab coffee at SUB", "Study together at Cameron Library", "Attend a campus event")
+  - Each chat thread includes a goals tab with 10+ activities to complete (e.g. "Grab coffee at SUB", "Study together at Cameron Library", "Attend a campus event", "User 1 does a favour for User 2", "Do a tedious task together (e.g. groceries)", "Hang out without spending money")
   - Match score increases with activity completion
-  - Both users can mark an activity as "Done" — this registers as a shared completion event
+  - Activities only completed when both users mark it as complete, and attach an image as proof
+  - Optional captioning for images
   - Completed activities are logged as a meaningful connection signal for Goal 3 analytics
   - Users can suggest a custom activity (free text, 80-char limit)
-  - Activity tab is optional and does not interfere with the core chat experience
 ### Feature 5: Safety & Reporting
 - US-5.01
   - Report option is accessible from any chat thread or profile view within 2 taps
