@@ -228,8 +228,9 @@ Flocker (working name) is a social app built for the purpose of helping universi
 <img width="311" height="174" alt="my-stack" src="https://github.com/user-attachments/assets/fcc81c60-df89-42d3-84ac-d7604b6de43b" />
 ### Frontend
 - TypeScript
-- React
-- Tailwind CSS
+- React (JS Library)
+- Tailwind (CSS Framework)
+- Base UI (Component Library)
 ### Backend
 - Ruby on Rails 8
   - API Mode
