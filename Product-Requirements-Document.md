@@ -168,11 +168,7 @@ Flocker (working name) is a social app built for the purpose of helping universi
   - Prompts can be refreshed once for a new set
   - Prompts disappear automatically after the first message is sent by either user
 - US-4.03
-  - A "Share Contact" button appears in the chat thread after 10+ messages have been exchanged between both users
-  - User selects what to share: Instagram handle, phone number, or both — nothing is shared without explicit user action
-  - Recipient sees the shared contact as a formatted card in the chat thread
-  - Contact sharing event is logged anonymously for analytics (proxy metric for meaningful connection — Goal 3)
-  - No contact information is stored by the app's servers after it is delivered to the recipient
+  - Contacts for user are visible on their profile
 - US-4.04
   - Each chat thread includes a goals tab with 10+ activities to complete (e.g. "Grab coffee at SUB", "Study together at Cameron Library", "Attend a campus event", "User 1 does a favour for User 2", "Do a tedious task together (e.g. groceries)", "Hang out without spending money")
   - Match score increases with activity completion
